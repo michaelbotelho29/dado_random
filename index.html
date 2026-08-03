@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo do Dado</title>
+    <style>
+        /* Fontes e fundo geral */
+        body {
+            background-color: #0d0f17;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        nav {
+            width: 100%;
+            max-width: 800px;
+            text-align: center;
+        }
+
+        /* Estilo do Título com Hover e Gradiente */
+        h1 {
+            margin: 0 0 20px 0;
+            padding: 15px 25px;
+            background: linear-gradient(135deg, #2563eb, #1d4ed8);
+            color: #ffffff;
+            border: 2px solid #3b82f6;
+            border-radius: 15px;
+            font-size: 28px;
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Hover no Título */
+        h1:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(37, 99, 235, 0.7);
+        }
+
+        /* Regras do Jogo */
+        .regras {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .regras span {
+            color: #ef4444;
+            font-weight: bold;
+        }
+
+        /* Container principal */
+        .parte {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+        }
+
+        /* Estilo e Hover na Imagem do Dado */
+        img {
+            width: 200px;
+            height: 200px;
+            object-fit: contain;
+            margin-top: 20px;
+            border-radius: 20px;
+            transition: transform 0.4s ease, filter 0.4s ease;
+            filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.2));
+        }
+
+        /* Hover na Imagem */
+        img:hover {
+            transform: scale(1.08) rotate(3deg);
+            filter: drop-shadow(0 0 20px rgba(59, 130, 246, 0.6));
+        }
+
+        /* Texto de resultado */
+        .tresPontos {
+            font-size: 26px;
+            font-weight: bold;
+            color: #38bdf8;
+            margin: 25px 0;
+        }
+
+        /* Estilo e Hover do Botão */
+        button {
+            background: linear-gradient(135deg, #2563eb, #1d4ed8);
+            color: #ffffff;
+            border: 2px solid #60a5fa;
+            padding: 18px 45px;
+            font-size: 22px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(37, 99, 235, 0.4);
+            transition: all 0.3s ease;
+            outline: none;
+        }
+
+        /* Hover no Botão ("Efeito Hover") */
+        button:hover {
+            background: linear-gradient(135deg, #1d4ed8, #1e40af);
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.8);
+            border-color: #93c5fd;
+        }
+
+        /* Clique no Botão */
+        button:active {
+            transform: translateY(1px) scale(0.98);
+            box-shadow: 0 3px 10px rgba(37, 99, 235, 0.5);
+        }
+    </style>
+</head>
+<body>
+    
+    <nav>
+        <h1>Tente girar o dado agora mesmo 😎</h1>
+        <p class="regras"><span>Regras</span>: Clique no botão 'Girar' e aguarde para ver os resultados.</p>
+    </nav>
+
+    <div class="parte">
+        <img src="lado1.png" alt="Lado do Dado">
+        <p class="tresPontos">...</p>
+        <button class="botao">Girar 😁</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
